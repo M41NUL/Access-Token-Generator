@@ -14,6 +14,8 @@
 [![License](https://img.shields.io/badge/license-Educational-BF5AF2?style=for-the-badge&logo=bookstack&logoColor=white)](https://github.com/M41NUL)
 [![Platform](https://img.shields.io/badge/platform-Garena_Free_Fire-FF9F0A?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://garena.com)
 [![Deploy](https://img.shields.io/badge/Hosted_on-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://eat-access-token-olive.vercel.app)
+[![Download](https://img.shields.io/badge/Download-v2.4.0-30D158?style=for-the-badge&logo=github&logoColor=white)](https://github.com/M41NUL/Access-Token-Generator/releases/tag/v2.4.0)
+[![Downloads](https://img.shields.io/github/downloads/M41NUL/Access-Token-Generator/total?style=for-the-badge&logo=download&logoColor=white&label=Total+Downloads&color=FF9F0A)](https://github.com/M41NUL/Access-Token-Generator/releases)
 
 <br/>
 
@@ -150,7 +152,7 @@ GET /Eat?eat_token={your_eat_token}
 | Tool | Description | Link |
 |:---|:---|:---|
 | 🎨 FF Long Bio Color | Apply colorful long bio to your Free Fire profile | [long-bio-color.netlify.app](https://long-bio-color.netlify.app) |
-| 📱 GitHub Apps | *(Coming soon — link will be added)* | — |
+| 📱 GitHub Apps | Download the latest release (v2.4.0) | [v2.4.0 Release](https://github.com/M41NUL/Access-Token-Generator/releases/tag/v2.4.0) |
 
 ---
 
